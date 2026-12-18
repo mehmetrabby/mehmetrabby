@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mehmet Rabby 👋
 
-<!--
-**mehmetrabby/mehmetrabby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO @ Edumax Tutor**
 
-Here are some ideas to get you started:
+Software developer and entrepreneur from Barishal, Bangladesh. I build products with AI, with a strong focus on design and architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- **Edumax Tutor** — a home-tuition platform based in Barishal
+- **DWNZO** — a video downloader
+- **Genmeal**
+- **Calcever**
+
+## Currently
+
+Growing Edumax Tutor and planning an IT company from Barishal.
+
+## Connect
+
+- Facebook: https://facebook.com/mehmetrabby
